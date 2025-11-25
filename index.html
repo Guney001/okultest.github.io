@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adnan Menderes Anadolu Lisesi</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Modern CSS -->
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+        }
+
+        /* NAVBAR */
+        nav{
+            width:100%;
+            padding:20px 20px;
+            position:fixed;
+            top:0;
+            left:0;
+            background:white;
+            box-shadow:0 4px 20px rgba(0,0,0,0.1);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            z-index:1000;
+        }
+
+        nav .logo{
+            font-size:22px;
+            font-weight:600;
+            color:#1a73e8;
+        }
+
+        nav ul{
+            display:flex;
+            gap:20px;
+            list-style:none;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#333;
+            font-weight:500;
+            transition:.3s;
+        }
+
+        nav ul li a:hover{
+            color:#1a73e8;
+        }
+
+        /* HERO */
+        .hero{
+            height:100vh;
+            background:url('https://images.unsplash.com/photo-1581091012184-2a9a4cb8a7b2?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            padding:0 20px;
+        }
+
+        .hero h1{
+            font-size:38px;
+            color:white;
+            font-weight:700;
+            text-shadow:0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p{
+            margin-top:15px;
+            font-size:18px;
+            color:white;
+            opacity:0.9;
+        }
+
+        /* SECTION */
+        section{
+            padding:80px 20px;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        h2.section-title{
+            font-size:28px;
+            text-align:center;
+            margin-bottom:40px;
+            color:#1a73e8;
+            font-weight:600;
+        }
+
+        /* CARDS */
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.1);
+            transition:.3s;
+            animation:fadeIn .8s ease forwards;
+            opacity:0;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        @keyframes fadeIn {
+            to { opacity:1; transform:translateY(0); }
+            from { opacity:0; transform:translateY(40px); }
+        }
+
+        /* FOOTER */
+        footer{
+            background:#1a73e8;
+            padding:30px;
+            text-align:center;
+            color:white;
+            margin-top:50px;
+        }
+
+        /* Responsive adjustments */
+        @media(max-width:600px){
+            .hero h1{ font-size:28px; }
+            .hero p{ font-size:16px; }
+            nav ul{ gap:10px; font-size:14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">Adnan Menderes A.L.</div>
+        <ul>
+            <li><a href="#hakkimizda">Hakkımızda</a></li>
+            <li><a href="#egitim">Eğitim</a></li>
+            <li><a href="#kulup">Kulüpler</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <div>
+            <h1>Adnan Menderes Anadolu Lisesi</h1>
+            <p>Geleceğe hazırlayan, modern eğitim anlayışı</p>
+        </div>
+    </div>
+
+    <!-- HAKKIMIZDA -->
+    <section id="hakkimizda">
+        <h2 class="section-title">Hakkımızda</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Misyon</h3>
+                <p>Öğrencilerimize özgüven kazandırmak, araştıran ve üretken bireyler yetiştirmek.</p>
+            </div>
+            <div class="card">
+                <h3>Vizyon</h3>
+                <p>Akademik başarıyı sosyal ve kültürel gelişimle birleştirerek geleceğin liderlerini yetiştirmek.</p>
+            </div>
+            <div class="card">
+                <h3>Değerler</h3>
+                <p>Saygı, başarı, sorumluluk, yenilikçilik ve dayanışma.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AKADEMİK -->
+    <section id="egitim">
+        <h2 class="section-title">Akademik Eğitim</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Derslikler</h3>
+                <p>Teknolojik altyapı ve modern sınıflarla eğitim ortamı.</p>
+            </div>
+            <div class="card">
+                <h3>Öğretmen Kadrosu</h3>
+                <p>Alanında deneyimli ve dinamik öğretmenlerimizle tam destek.</p>
+            </div>
+            <div class="card">
+                <h3>Başarı Programı</h3>
+                <p>LGS ve YKS için sistematik ve kişiye özel hazırlık planları.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KULÜPLER -->
+    <section id="kulup">
+        <h2 class="section-title">Kulüpler & Etkinlikler</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Spor Kulübü</h3>
+                <p>Futbol, basketbol, voleybol, atletizm ve turnuvalar.</p>
+            </div>
+            <div class="card">
+                <h3>Bilim ve Robotik Kulübü</h3>
+                <p>Kodlama, mühendislik ve teknoloji projeleri.</p>
+            </div>
+            <div class="card">
+                <h3>Müzik & Sanat Kulübü</h3>
+                <p>Konserler, sergiler ve yaratıcı atölyeler ile sanat gelişimi.</p>
+            </div>
+            <div class="card">
+                <h3>Geziler & Etkinlikler</h3>
+                <p>Öğrenci gezileri, yarışmalar ve kültürel etkinlikler.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim">
+        <h2 class="section-title">İletişim</h2>
+        <p style="text-align:center; font-size:16px; line-height:1.8;">
+            Adres: Adnan Menderes Caddesi No:1, İstanbul<br>
+            Telefon: (0212) 000 00 00<br>
+            E-posta: info@adnanmenderesal.edu.tr
+        </p>
+    </section>
+
+    <footer>
+        © 2025 Adnan Menderes Anadolu Lisesi – Tüm Hakları Saklıdır.
+    </footer>
+
+</body>
+</html>
